@@ -1,0 +1,11 @@
+secrets/
+data/
+exports/
+logs/
+_old/
+.build/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
